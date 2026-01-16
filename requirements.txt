@@ -1,0 +1,10 @@
+python-dotenv
+gradio
+numpy
+plotly
+scikit-learn
+langchain
+chromadb
+openai
+transformers
+huggingface-hub

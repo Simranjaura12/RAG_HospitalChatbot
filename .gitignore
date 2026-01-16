@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+venv/
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model / cache files
+*.pt
+*.bin
+*.safetensors
+~/.cache/
+
+# OS
+.DS_Store
+Thumbs.db
